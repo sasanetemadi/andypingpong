@@ -1,0 +1,23 @@
+# ---- Python ----
+__pycache__/
+*.pyc
+
+# ---- Fortran / compiled ----
+*.o
+*.mod
+*.exe
+*.spec
+*.txt
+*.db
+*.json
+# ---- Build output ----
+build/
+dist/
+bin/
+
+# ---- Logs ----
+*.log
+
+# ---- OS junk ----
+.DS_Store
+Thumbs.db
